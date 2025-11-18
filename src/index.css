@@ -1,0 +1,337 @@
+/* =====================
+   Global Styles
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  transition: 0.25s ease;
+  
+}
+
+body {
+  background: linear-gradient(140deg, #e3f2fd, #fce4ec);
+  color: #222;
+  padding: 25px;
+  /* border: solid 2px #3a3838; */
+}
+
+body.dark {
+  background: linear-gradient(140deg, #121212, #1e1e1e);
+  color: #f2f2f2;
+}
+
+/* =====================
+   Full Border Layout
+===================== */
+.app-border-box {
+  border: 3px dashed #9c27b0;
+  border-radius: 20px;
+  padding: 25px;
+  max-width: 1250px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(10px);
+}
+
+body.dark .app-border-box {
+  background: rgba(20, 20, 20, 0.45);
+  border-color: #ff9800;
+}
+
+/* Container */
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =====================
+   Navbar
+===================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #42a5f5, #7e57c2);
+  padding: 18px 22px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  align-items: center;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.navbar-title {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+ body.dark .navbar {
+  background: linear-gradient(90deg, #6a1b9a, #8e24aa, #ab47bc);
+}
+
+
+
+
+
+/* Buttons */
+button {
+  background: linear-gradient(90deg, #7e57c2, #42a5f5);
+  color: #fff;
+  border: none;
+  margin-right: 9px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(0,0,0,0.25);
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* =====================
+   Search Box
+===================== */
+.search-input {
+  padding: 12px 14px;
+  width: 260px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  outline: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  background: #ffffffc7;
+}
+
+.search-input:hover {
+  border-color: #7e57c2;
+}
+
+body.dark .search-input {
+  background: #2a2a2a;
+  border: 1px solid #555;
+  color: #eee;
+}
+
+/* =====================
+   Filters Section
+===================== */
+.controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  background: #fff;
+  cursor: pointer;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.15);
+}
+
+select:hover {
+  border-color: #42a5f5;
+}
+
+body.dark select {
+  background: #2a2a2a;
+  color: #ddd;
+  border-color: #666;
+}
+
+/* =====================
+   Cards Layout
+===================== */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.company-card {
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.85);
+  border: 2px solid transparent;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🔥 Animated gradient border */
+.company-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(135deg, #ff4081, #7c4dff, #42a5f5, #26c6da);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.company-card:hover::before {
+  opacity: 1;
+}
+
+/* 🔥 Hover Lift Effect */
+.company-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.22);
+}
+
+/* 🌙 DARK MODE */
+body.dark .company-card {
+  background: rgba(35, 35, 35, 0.7);
+  box-shadow: 0px 5px 14px rgba(255,255,255,0.05);
+}
+
+body.dark .company-card:hover {
+  background: rgba(45, 45, 45, 0.85);
+}
+
+body.dark .company-card::before {
+  background: linear-gradient(135deg, #ff9800, #ff5722, #f44336, #ab47bc);
+}
+
+/* =============================
+   CARD CONTENT STYLES
+============================= */
+
+.company-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+body.dark .company-title {
+  color: #f8f8f8;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.label {
+  font-weight: 600;
+  color: #555;
+}
+
+.value {
+  color: #111;
+  font-weight: 500;
+}
+
+body.dark .label {
+  color: #ccc;
+}
+
+body.dark .value {
+  color: #fff;
+}
+/* =====================
+   Table View
+===================== */
+.company-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  text-align: center;
+  
+}
+
+.company-table th {
+  background: linear-gradient(90deg, #42a5f5, #7e57c2);
+  color: white;
+  padding: 14px;
+  border-right: 1px solid #484040;
+}
+
+.company-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e2e2e2;
+  border-right: 1px solid #484040;
+}
+
+company-table tr:hover {
+  background: #f9f3ff;
+}
+
+body.dark .company-table {
+  background: #222;
+}
+
+body.dark .company-table th {
+  /* background: linear-gradient(90deg, #ff7043, #ffa726); */
+  background: linear-gradient(90deg, #6a1b9a, #8e24aa, #ab47bc);
+}
+
+body.dark .company-table td {
+  border-bottom: 1px solid #444;
+}
+
+/* =====================
+   Pagination
+===================== */
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.pagination button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #42a5f5, #7e57c2);
+  color: white;
+}
+
+.pagination button:hover {
+  opacity: 0.9;
+}
+
+/* =====================
+   Responsive
+===================== */
+@media (max-width: 600px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,49 @@
+[
+
+  { "id": 1, "name": "TechNova", "industry": "Software", "location": "Hyderabad", "employees": 200 },
+  { "id": 2, "name": "CodeMatrix", "industry": "Software", "location": "Bangalore", "employees": 180 },
+  { "id": 3, "name": "SoftCraft", "industry": "Software", "location": "Pune", "employees": 220 },
+  { "id": 4, "name": "NextGen Apps", "industry": "Software", "location": "Chennai", "employees": 140 },
+  { "id": 5, "name": "AlphaLogic", "industry": "Software", "location": "Hyderabad", "employees": 310 },
+  { "id": 6, "name": "BlueWave Tech", "industry": "Software", "location": "Mumbai", "employees": 260 },
+  { "id": 7, "name": "DigitalSpace", "industry": "Software", "location": "Kolkata", "employees": 190 },
+  { "id": 8, "name": "CloudEra", "industry": "Software", "location": "Delhi", "employees": 150 },
+  { "id": 9, "name": "PrimeSoft", "industry": "Software", "location": "Noida", "employees": 275 },
+  { "id": 10, "name": "SkyHigh Innovations", "industry": "Software", "location": "Gurgaon", "employees": 320 },
+
+
+  { "id": 11, "name": "GreenFields", "industry": "Agriculture", "location": "Bangalore", "employees": 80 },
+  { "id": 12, "name": "AgroLife", "industry": "Agriculture", "location": "Hyderabad", "employees": 60 },
+  { "id": 13, "name": "FarmFresh", "industry": "Agriculture", "location": "Chennai", "employees": 95 },
+  { "id": 14, "name": "AgroSmart", "industry": "Agriculture", "location": "Pune", "employees": 120 },
+  { "id": 15, "name": "CropCare Ltd", "industry": "Agriculture", "location": "Delhi", "employees": 110 },
+  { "id": 16, "name": "HarvestLand", "industry": "Agriculture", "location": "Kolkata", "employees": 70 },
+  { "id": 17, "name": "Plantify Agro", "industry": "Agriculture", "location": "Mumbai", "employees": 100 },
+  { "id": 18, "name": "GreenGrow", "industry": "Agriculture", "location": "Jaipur", "employees": 85 },
+  { "id": 19, "name": "AgriPulse", "industry": "Agriculture", "location": "Lucknow", "employees": 55 },
+  { "id": 20, "name": "NatureRoots", "industry": "Agriculture", "location": "Nagpur", "employees": 130 },
+
+
+  { "id": 21, "name": "FinSolve", "industry": "Finance", "location": "Mumbai", "employees": 300 },
+  { "id": 22, "name": "MoneyBridge", "industry": "Finance", "location": "Hyderabad", "employees": 250 },
+  { "id": 23, "name": "CapitalWise", "industry": "Finance", "location": "Delhi", "employees": 280 },
+  { "id": 24, "name": "FinancePlus", "industry": "Finance", "location": "Bangalore", "employees": 320 },
+  { "id": 25, "name": "LoanDesk", "industry": "Finance", "location": "Pune", "employees": 210 },
+  { "id": 26, "name": "MoneyMint", "industry": "Finance", "location": "Chennai", "employees": 190 },
+  { "id": 27, "name": "WealthHive", "industry": "Finance", "location": "Kolkata", "employees": 260 },
+  { "id": 28, "name": "CreditKing", "industry": "Finance", "location": "Jaipur", "employees": 230 },
+  { "id": 29, "name": "FinEdge", "industry": "Finance", "location": "Surat", "employees": 175 },
+  { "id": 30, "name": "CashFlow India", "industry": "Finance", "location": "Noida", "employees": 340 },
+
+
+  { "id": 31, "name": "EduSmart", "industry": "Education", "location": "Delhi", "employees": 150 },
+  { "id": 32, "name": "BrightMinds", "industry": "Education", "location": "Hyderabad", "employees": 120 },
+  { "id": 33, "name": "LearnPlus", "industry": "Education", "location": "Bangalore", "employees": 200 },
+  { "id": 34, "name": "StudyHub", "industry": "Education", "location": "Mumbai", "employees": 180 },
+  { "id": 35, "name": "EduForce", "industry": "Education", "location": "Chennai", "employees": 160 },
+  { "id": 36, "name": "KnowledgeWorks", "industry": "Education", "location": "Kolkata", "employees": 140 },
+  { "id": 37, "name": "SkillPath", "industry": "Education", "location": "Pune", "employees": 190 },
+  { "id": 38, "name": "LearnEra", "industry": "Education", "location": "Noida", "employees": 130 },
+  { "id": 39, "name": "EduMaster", "industry": "Education", "location": "Gurgaon", "employees": 170 },
+  { "id": 40, "name": "AcademiaPro", "industry": "Education", "location": "Indore", "employees": 155 }
+]
